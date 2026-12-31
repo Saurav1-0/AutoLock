@@ -1,4 +1,4 @@
-package com.example.autolock
+package com.autolock.app
 
 import android.Manifest
 import android.annotation.SuppressLint

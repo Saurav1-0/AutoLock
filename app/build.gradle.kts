@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.autolock"
+    namespace = "com.autolock.app"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.autolock"
+        applicationId = "com.autolock.app"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

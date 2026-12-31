@@ -1,4 +1,4 @@
-package com.example.autolock
+package com.autolock.app
 
 import android.app.admin.DevicePolicyManager
 import android.bluetooth.BluetoothDevice

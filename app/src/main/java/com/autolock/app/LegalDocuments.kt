@@ -1,4 +1,4 @@
-package com.example.autolock
+package com.autolock.app
 
 import android.content.SharedPreferences
 import androidx.compose.foundation.BorderStroke
@@ -104,7 +104,7 @@ private data class LegalSection(
 private val termsAndConditionsSections = listOf(
     LegalSection(
         "1. Acceptance of Terms",
-        "These Terms & Conditions govern your download, installation, access, and use of the AutoLock Android application (\"App\"), package ID com.example.autolock, developed and provided by $DEVELOPER_NAME (\"Developer\"). By ticking the acceptance boxes and tapping \"Accept & Continue\", you enter into a binding agreement with the Developer. If you do not agree to any part of these terms, tap \"Decline & Exit\" and uninstall the App."
+        "These Terms & Conditions govern your download, installation, access, and use of the AutoLock Android application (\"App\"), package ID com.autolock.app, developed and provided by $DEVELOPER_NAME (\"Developer\"). By ticking the acceptance boxes and tapping \"Accept & Continue\", you enter into a binding agreement with the Developer. If you do not agree to any part of these terms, tap \"Decline & Exit\" and uninstall the App."
     ),
     LegalSection(
         "2. Limited License Grant",
@@ -171,7 +171,7 @@ private val termsAndConditionsSections = listOf(
 private val privacyPolicySections = listOf(
     LegalSection(
         "1. Offline-First Privacy Overview",
-        "AutoLock (com.example.autolock) is designed as an offline-only local utility. The current release does NOT declare or request the android.permission.INTERNET permission, does NOT operate developer-controlled servers, does NOT require account registration, and does NOT include third-party advertising, behavioral tracking, analytics, or crash-reporting SDKs."
+        "AutoLock (com.autolock.app) is designed as an offline-only local utility. The current release does NOT declare or request the android.permission.INTERNET permission, does NOT operate developer-controlled servers, does NOT require account registration, and does NOT include third-party advertising, behavioral tracking, analytics, or crash-reporting SDKs."
     ),
     LegalSection(
         "2. Data Stored Strictly On Your Device",
@@ -363,7 +363,7 @@ fun LegalAcceptanceScreen(
                     )
 
                     Text(
-                        text = "AutoLock (com.example.autolock) • Developer: $DEVELOPER_NAME • Effective: $LEGAL_EFFECTIVE_DATE",
+                        text = "AutoLock (com.autolock.app) • Developer: $DEVELOPER_NAME • Effective: $LEGAL_EFFECTIVE_DATE",
                         fontSize = 11.sp,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

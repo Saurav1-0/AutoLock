@@ -1,4 +1,4 @@
-package com.example.autolock.ui.theme
+package com.autolock.app.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
